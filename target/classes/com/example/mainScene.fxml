@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.mainController">
+   <children>
+      <Button layoutX="381.0" layoutY="68.0" mnemonicParsing="false" onAction="#onButtonClick" text="Enter" />
+      <Label layoutX="112.0" layoutY="33.0" text="RGB7017 - Өгөгдсөн сарыг жил сар руу шилжүүл." textFill="#72792b">
+         <font>
+            <Font size="17.0" />
+         </font></Label>
+      <Label layoutX="112.0" layoutY="73.0" text="Сараа оруулна уу" />
+      <TextField fx:id="txtName" layoutX="221.0" layoutY="68.0" promptText="Сараа энд оруулна уу" />
+      <Label fx:id="lblJil" layoutX="137.0" layoutY="94.0" text="Жил" />
+      <Label fx:id="lblSar" layoutX="139.0" layoutY="117.0" text="Сар" />
+   </children>
+</AnchorPane>
